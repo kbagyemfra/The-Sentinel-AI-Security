@@ -1,0 +1,51 @@
+PROJECT: 2-YEAR AI SECURITY PRODUCT PIPELINE (YEARS 2 & 3)
+GOAL: Launch 6 distinct "AI Security" products based on proven R&D from Year 1.
+
+STRATEGY: "Build Studio" Model. 
+- 3 Launches per year.
+- Each project builds on the code/data of the previous one.
+
+YEAR 2: THE WATCHER (DATA & TOOLS)
+--------------------------------------------------------------------------------
+Q1 Project: "THE SENTINEL SUITE" (Threat Intel)
+- Core Ideas: #11 (Honeypot), #14 (Plugin Index), #15 (Brand Monitor).
+- Objective: Build a passive data collection network.
+- Tech: Python Scrapers, Docker, Postgres.
+- Deliverable: A paid API feed of "Active Malicious Prompts" and "Fake Bots."
+
+Q2 Project: "THE RED BOX" (Active Defense)
+- Core Ideas: #5 (RAG Poisoning), #4 (Wallet Shield), #2 (Canary).
+- Objective: A Python library/middleware for developers.
+- Tech: LangChain, Vector DBs, Algorithm Design.
+- Deliverable: `pip install redbox-ai` (SaaS license).
+
+Q3/Q4 Project: "THE AUTHORITY PLATFORM" (Trust)
+- Core Ideas: #13 (Leaderboard), #20 (Safety Certificate).
+- Objective: Public reputation and compliance auditing.
+- Tech: Next.js Frontend, Automated Scanning Backend.
+- Deliverable: A public website ranking AI safety + "Certified Safe" badge sales.
+
+YEAR 3: DEEP TECH (SPECIALIZATION)
+--------------------------------------------------------------------------------
+H1 Project: "THE COMPLIANCE GATEWAY" (Middleware)
+- Core Ideas: #1 (HIPAA-Guard).
+- Objective: High-performance proxy for regulated industries.
+- Tech: Go/Rust, NeMo Guardrails, PII Redaction models.
+- Deliverable: Enterprise B2B SaaS for HealthTech.
+
+H2 Project: "THE DEEPFAKE LAB" (Forensics)
+- Core Ideas: #19 (Deepfake Detect), #10 (Voice Red Team).
+- Objective: Audio/Video authentication API.
+- Tech: PyTorch, Audio Signal Processing.
+- Deliverable: API for Identity Verification companies.
+
+End of Year 3 Project: "THE LEGAL TRUTH" (Vertical SaaS)
+- Core Ideas: #7 (Legal Citation Verifier).
+- Objective: Niche tool for high-value legal market.
+- Tech: Advanced RAG, Knowledge Graphs.
+- Deliverable: Desktop App for Lawyers.
+
+RESOURCE REQUIREMENTS:
+- Server: Upgraded VPS (GPU required for Year 3).
+- Budget: Funded by Year 1 Consulting/Bounties.
+- Time: 10-15 Hours/Week.

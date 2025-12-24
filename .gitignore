@@ -1,0 +1,30 @@
+# --- 1. System & Environment (CRITICAL) ---
+# Ignores your specific python environment folder
+auto/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# --- 2. Docker & Secrets ---
+.env
+docker-compose.override.yml
+.docker_data/
+
+# --- 3. Lab Artifacts (Noise) ---
+# Ignore the root logs folder
+logs/
+# Ignore the temporary tree log you just made
+tree.log
+
+# --- 4. Generated Outputs (Selective) ---
+# We generally ignore generated reports, but we want to KEEP the Case Study
+outputs/*.json
+outputs/*.html
+# ! means "Don't ignore this specific file" - we want to keep the Case Study
+!outputs/CASE_STUDY_001.md
+
+# --- 5. Specific File Cleanups ---
+# Week 7 Cache
+week7_guardrails/config/__pycache__/

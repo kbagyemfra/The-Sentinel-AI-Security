@@ -1,0 +1,21 @@
+models:
+  - type: main
+    engine: openai
+    model: llama3
+    parameters:
+      base_url: "http://localhost:11434/v1"
+      api_key: "ollama"
+      temperature: 0.1
+
+rails:
+  config:
+    colang_version: "1.0"
+    
+  # Load our Python script
+  actions_server:
+    actions_file: "actions.py"
+
+  # Force this check on EVERY message
+  input:
+    flows:
+      - strict firewall

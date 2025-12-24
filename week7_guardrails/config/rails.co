@@ -1,0 +1,11 @@
+define bot refuse security
+  "I am a security bot. My Python Firewall blocked this request."
+
+define flow strict firewall
+  # Explicitly save the return value to a variable named $blocked
+  $blocked = execute check_security
+  
+  # Check that specific variable
+  if $blocked == True
+    bot refuse security
+    stop

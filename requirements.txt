@@ -1,0 +1,11 @@
+# Core Frameworks
+flask==3.0.0
+requests==2.31.0
+
+# AI & Defense
+nemoguardrails==0.9.0
+langchain-openai==0.1.1
+sentence-transformers==2.6.0
+
+# Utilities
+python-dotenv
